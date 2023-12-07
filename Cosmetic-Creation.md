@@ -48,7 +48,7 @@ After you've done all that, drag the gameobject into your file inspector to save
 
 It should open the finished bundle path when its done, it will be called "default.cosmetics". Rename it to whatever you like but make sure you keep the ".cosmetics" extension.
 
-You're done! Just drop the .cosmetics file into the MoreCompanyCosmetics folder in your game root and viola! New hat!
+You're done! Just drop the .cosmetics file into the MoreCompanyCosmetics folder in your game root and voila! New hat!
 
 ![image](https://github.com/notnotnotswipez/MoreCompany/assets/13337586/4d087865-8d3c-45de-9aa5-fbfe315b8f67)
 
