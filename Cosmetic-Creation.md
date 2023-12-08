@@ -5,9 +5,7 @@
 # Cosmetic Package
 After downloading and installing the package, you should see a MoreCompanyCosmetics folder in your assets folder. Inside, theres a prefab labeled "_**CosmeticPersonExample**_".
 #
-
 ![](https://github.com/notnotnotswipez/MoreCompany/blob/master/assets/Screenshot202312-04190638.png)
-
 #
 Drag this prefab into your scene, you should see the default scavenger model with his hand on his hips.
 Right click the prefab in your hierarchy, then select: 
